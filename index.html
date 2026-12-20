@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shinian He — Konzertpianistin | Concert Pianist</title>
+  <meta name="description" content="Offizielle Website der Konzertpianistin Shinian He (Wien). Biografie, neue Veröffentlichung J. S. Bach: BWV 825 – Ravel: M.30 (BT-Edition), Publikationen und Kontakt.">
+  <meta property="og:title" content="Shinian He — Konzertpianistin">
+  <meta property="og:description" content="Offizielle Website der Konzertpianistin Shinian He. Neues Album: J. S. Bach: BWV 825 – Ravel: M.30.">
+  <meta property="og:image" content="assets/images/hero.jpg">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#home" class="brand" data-go-page="0" aria-label="Shinian He Startseite">SHINIAN HE</a>
+
+      <nav class="nav-desktop" aria-label="Hauptnavigation">
+        <a href="#biografie" class="nav-link" data-go-page="1" data-i18n="nav_bio">Biografie</a>
+        <a href="#diskografie" class="nav-link" data-go-page="2" data-i18n="nav_disc">Diskografie</a>
+        <a href="#publikationen" class="nav-link" data-go-page="3" data-i18n="nav_pub">Publikationen</a>
+        <a href="#kontakt" class="nav-link" data-go-page="4" data-i18n="nav_contact">Kontakt</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Sprache wählen">
+          <button type="button" class="lang-btn is-active" data-lang-btn="de" aria-pressed="true">DE</button>
+          <span class="lang-sep" aria-hidden="true">|</span>
+          <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
+        </div>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobile-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="nav-mobile" id="mobile-nav" aria-label="Mobile Navigation" hidden>
+      <a href="#home" class="mobile-link" data-go-page="0">SHINIAN HE</a>
+      <a href="#biografie" class="mobile-link" data-go-page="1" data-i18n="nav_bio">Biografie</a>
+      <a href="#diskografie" class="mobile-link" data-go-page="2" data-i18n="nav_disc">Diskografie</a>
+      <a href="#publikationen" class="mobile-link" data-go-page="3" data-i18n="nav_pub">Publikationen</a>
+      <a href="#kontakt" class="mobile-link" data-go-page="4" data-i18n="nav_contact">Kontakt</a>
+    </nav>
+  </header>
+
+  <!-- Right-side Full-Page Indicator -->
+  <aside class="fp-dots" aria-label="Seitennavigation">
+    <div class="fp-counter" aria-live="polite">
+      <span id="fp-current">01</span>
+      <span class="fp-counter-sep">/</span>
+      <span>05</span>
+    </div>
+    <button type="button" class="fp-dot is-active" data-go-page="0" aria-label="SHINIAN HE" title="SHINIAN HE"></button>
+    <button type="button" class="fp-dot" data-go-page="1" aria-label="Biografie" title="Biografie"></button>
+    <button type="button" class="fp-dot" data-go-page="2" aria-label="Diskografie" title="Diskografie"></button>
+    <button type="button" class="fp-dot" data-go-page="3" aria-label="Publikationen" title="Publikationen"></button>
+    <button type="button" class="fp-dot" data-go-page="4" aria-label="Kontakt" title="Kontakt"></button>
+  </aside>
+
+  <!-- Full-Page Viewport -->
+  <main class="fullpage-viewport" id="fullpage-viewport">
+    <div class="fullpage-track" id="fullpage-track" style="--page-index: 0;">
+
+      <!-- Page 1: Hero -->
+      <section class="fp-section hero is-active" id="home" data-page-index="0" aria-label="Startbereich">
+        <img src="assets/images/hero.jpg" alt="Shinian He am Konzertflügel" class="hero-bg">
+        <div class="hero-vignette" aria-hidden="true"></div>
+
+        <div class="hero-content fp-anim">
+          <p class="hero-eyebrow" data-i18n="hero_eyebrow">Pianist</p>
+          <h1 class="hero-title">SHINIAN HE</h1>
+          <p class="hero-subtitle" data-i18n="hero_subtitle">Konzertpianistin · Wien</p>
+
+          <div class="hero-cta-group">
+            <a href="#biografie" class="btn btn-primary" data-go-page="1" data-i18n="hero_enter">Enter</a>
+            <a href="#diskografie" class="btn btn-secondary" data-go-page="2" data-i18n="hero_listen">Neues Album hören</a>
+          </div>
+        </div>
+
+        <button type="button" class="scroll-cue" data-go-page="1" aria-label="Zur nächsten Seite">
+          <span class="scroll-cue-line"></span>
+        </button>
+      </section>
+
+      <!-- Page 2: Biografie -->
+      <section class="fp-section bio-section" id="biografie" data-page-index="1" aria-label="Biografie">
+        <div class="keys-banner" aria-hidden="true">
+          <img src="assets/images/piano-keys-banner.jpg" alt="">
+          <div class="keys-banner-fade"></div>
+        </div>
+
+        <div class="fp-content">
+          <div class="container">
+            <header class="section-header fp-anim">
+              <p class="section-script" data-i18n="bio_script">Biografie</p>
+              <h2 class="section-title" data-i18n="bio_heading">Shinian He</h2>
+              <p class="section-kicker" data-i18n="bio_role">Pianistin</p>
+            </header>
+
+            <div class="milestones fp-anim" aria-label="Stationen und Konzertsäle">
+              <span class="milestone-item">Universität Mozarteum Salzburg</span>
+              <span class="milestone-dot" aria-hidden="true"></span>
+              <span class="milestone-item">mdw Wien</span>
+              <span class="milestone-dot" aria-hidden="true"></span>
+              <span class="milestone-item">Wiener Konzerthaus</span>
+              <span class="milestone-dot" aria-hidden="true"></span>
+              <span class="milestone-item">Hofburg Wien</span>
+            </div>
+
+            <div class="bio-card fp-anim">
+              <div class="bio-toolbar">
+                <div class="lang-pill" role="tablist" aria-label="Biografie-Sprache">
+                  <button type="button" class="lang-pill-btn is-active" data-lang-btn="de" role="tab" aria-selected="true">DE · Deutsch</button>
+                  <button type="button" class="lang-pill-btn" data-lang-btn="en" role="tab" aria-selected="false">EN · English</button>
+                </div>
+              </div>
+
+              <article class="bio-text" data-lang-panel="de" lang="de">
+                <p class="bio-lead">Shinian He | Pianistin</p>
+                <p>Die in Europa und Asien tätige Pianistin Shinian He empfing ihr fundiertes musikalisches Studium an den renommiertesten Universitäten Europas: Sie absolvierte ihr Bachelorstudium Klavier mit Auszeichnung an der Universität Mozarteum Salzburg und absolviert ihr Masterstudium an der Universität für Musik und darstellende Kunst Wien sowie ein Parallelstudium der Kirchenmusik in der Erzdiözese Wien.</p>
+                <p>Ihre rege Konzerttätigkeit führte sie bereits in bedeutende Säle wie das Wiener Konzerthaus, den Festsaal der Wiener Hofburg sowie den Wiener Saal der Stiftung Mozarteum. Shinian He ist Preisträgerin zahlreicher nationaler und internationaler Wettbewerbe (u. a. Yamaha-Klavierwettbewerb, National Student Convention u. a.).</p>
+                <p>Neben ihrer künstlerischen Tätigkeit widmet sie sich auch der musikwissenschaftlichen Forschung: Sie ist Autorin einer weltweit publizierten und mehrsprachig übersetzten Facharbeit zum Thema Mentales Training im Klavierspiel (ISBN 978-620-0-44963-4).</p>
+              </article>
+
+              <article class="bio-text" data-lang-panel="en" lang="en" hidden>
+                <p class="bio-lead">Shinian He | Pianist</p>
+                <p>Active in Europe and Asia, pianist Shinian He received her thorough musical education at some of Europe’s most prestigious institutions: She completed her Bachelor's degree in piano with honors at the Mozarteum University Salzburg, and is pursuing her Master's degree at the University of Music and Performing Arts Vienna alongside parallel studies in sacred music in the Erzdiözese Wien.</p>
+                <p>Her active concert career has taken her to renowned venues such as the Wiener Konzerthaus, the Festsaal of the Vienna Hofburg, and the Wiener Saal of the Mozarteum Foundation. Shinian He is a prize winner at numerous national and international competitions (e.g., the Yamaha Piano Competition).</p>
+                <p>Alongside her concert performances, she is dedicated to musicological research: She is the author of an internationally published and translated academic study on Mental Training in Piano Playing (ISBN 978-620-0-44963-4).</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Page 3: Diskografie -->
+      <section class="fp-section disc-section" id="diskografie" data-page-index="2" aria-label="Diskografie">
+        <div class="fp-content">
+          <div class="container">
+            <header class="section-header section-header-compact fp-anim">
+              <p class="section-script" data-i18n="disc_script">Diskografie</p>
+              <h2 class="section-title" data-i18n="disc_heading">Aktuelle Veröffentlichung</h2>
+            </header>
+
+            <div class="release-card fp-anim">
+              <div class="release-grid">
+                <!-- Left Column: Cover + Tracklist -->
+                <div class="release-col-left">
+                  <div class="release-head">
+                    <div class="release-cover-wrap">
+                      <img src="assets/images/ep-cover.jpg" alt="Albumcover J. S. Bach: BWV 825 – Ravel: M.30" class="release-cover">
+                    </div>
+
+                    <div class="release-info">
+                      <div class="release-badges">
+                        <span class="badge badge-gold">BT-Edition</span>
+                        <span class="badge badge-subtle">17. Dez 2026</span>
+                        <span class="badge badge-subtle">EAN 9008798793105</span>
+                      </div>
+                      <h3 class="release-title">J. S. Bach: BWV 825 – Ravel: M.30</h3>
+                      <p class="release-artist">Shinian He · EP · 13:21</p>
+                    </div>
+                  </div>
+
+                  <ol class="tracklist" aria-label="Titelliste">
+                    <li>
+                      <span class="track-num">01</span>
+                      <span class="track-name">Partita No. 1 in B-Flat Major, BWV 825: I. Preludium</span>
+                      <span class="track-dur">1:44</span>
+                    </li>
+                    <li>
+                      <span class="track-num">02</span>
+                      <span class="track-name">Partita No. 1 in B-Flat Major, BWV 825: II. Allemande</span>
+                      <span class="track-dur">2:12</span>
+                    </li>
+                    <li>
+                      <span class="track-num">03</span>
+                      <span class="track-name">Partita No. 1 in B-Flat Major, BWV 825: IV. Sarabande</span>
+                      <span class="track-dur">3:52</span>
+                    </li>
+                    <li>
+                      <span class="track-num">04</span>
+                      <span class="track-name">Jeux d’eau, M. 30</span>
+                      <span class="track-dur">5:33</span>
+                    </li>
+                  </ol>
+                </div>
+
+                <!-- Right Column: Compact Spotify Player + 9 Links -->
+                <div class="release-col-right">
+                  <div class="spotify-embed-wrap">
+                    <iframe
+                      title="Spotify Player: J. S. Bach: BWV 825 – Ravel: M.30"
+                      src="https://open.spotify.com/embed/album/1FY6gVZNsyDgg8IEB0xW1Z?utm_source=generator&amp;theme=0"
+                      width="100%"
+                      height="152"
+                      frameborder="0"
+                      allowfullscreen=""
+                      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                      loading="lazy">
+                    </iframe>
+                  </div>
+
+                  <p class="platform-heading" data-i18n="disc_platforms">Anhören &amp; Kaufen</p>
+                  <div class="platform-grid">
+                    <a class="platform-btn" href="https://open.spotify.com/album/1FY6gVZNsyDgg8IEB0xW1Z" target="_blank" rel="noopener noreferrer">
+                      <svg class="platform-icon icon-spotify" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm4.58 14.42a.75.75 0 0 1-1.03.25c-2.82-1.72-6.37-2.11-10.55-1.15a.75.75 0 1 1-.34-1.46c4.58-1.05 8.51-.6 11.67 1.33a.75.75 0 0 1 .25 1.03zm1.22-2.72a.94.94 0 0 1-1.29.31c-3.23-1.99-8.15-2.56-11.97-1.4a.94.94 0 1 1-.55-1.8c4.37-1.33 9.79-.68 13.5 1.6a.94.94 0 0 1 .31 1.29zm.11-2.84C14.04 8.56 7.66 8.35 3.96 9.48a1.12 1.12 0 1 1-.65-2.15c4.25-1.29 11.3-1.04 15.74 1.6a1.12 1.12 0 1 1-1.14 1.93z"/></svg>
+                      <span>Spotify</span>
+                    </a>
+
+                    <a class="platform-btn" href="https://music.apple.com/AT/album/j-s-bach-bwv-825-ravel-m-30-ep/6838291847?uo=4" target="_blank" rel="noopener noreferrer">
+                      <svg class="platform-icon icon-apple" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 3v11.18A3.5 3.5 0 1 1 16 11V6.8l-7 1.75v7.63A3.5 3.5 0 1 1 7 13V6.1L18 3z"/></svg>
+                      <span>Apple Music</span>
+                    </a>
+
+                    <a class="platform-btn" href="https://tidal.com/album/580934594/u" target="_blank" rel="noopener noreferrer">
+                      <svg class="platform-icon icon-tidal" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5 9.5 9.5 6.5 12.5 3.5 9.5 6.5 6.5zm5.5 0 3 3-3 3-3-3 3-3zm5.5 0 3 3-3 3-3-3 3-3zm-5.5 5.5 3 3-3 3-3-3 3-3z"/></svg>
+                      <span>TIDAL</span>
+                    </a>
+
+                    <a class="platform-btn" href="https://music.youtube.com/playlist?list=OLAK5uy_lLsxMk534m-_LaSOkGvAIsFd1tfC47MzA" target="_blank" rel="noopener noreferrer">
+                      <svg class="platform-icon icon-youtube" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 15.2a5.2 5.2 0 1 1 0-10.4 5.2 5.2 0 0 1 0 10.4zm-1.6-7.6v4.8l4.1-2.4-4.1-2.4z"/></svg>
+                      <span>YouTube Music</span>
+                    </a>
+
+                    <a class="platform-btn" href="https://www.qobuz.com/us-en/album/j-s-bach-bwv-825-ravel-m30-shinian-he/sug2w54s5ng0q" target="_blank" rel="noopener noreferrer">
+                      <svg class="platform-icon icon-qobuz" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 5.45 16.16l2.2 2.2 1.41-1.41-2.2-2.2A9 9 0 0 0 12 3zm0 14a5 5 0 1 1 0-10 5 5 0 0 1 0 10zm0-7a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"/></svg>
+                      <span>Qobuz</span>
+                    </a>
+
+                    <a class="platform-btn" href="https://www.amazon.de/dp/B0HSCNSTM4" target="_blank" rel="noopener noreferrer">
+                      <svg class="platform-icon icon-amazon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16.5c4.6 3.1 10.8 3.2 15.6.3a.8.8 0 0 1 .9 1.3c-5.3 3.4-12.1 3.3-17.2-.2a.8.8 0 1 1 .7-1.4zm15.2-1.1c.6.1 1.4-.1 1.9.4.5.6-.1 1.7-.4 2.4-.2.4.1.6.5.3 1.1-.9 1.4-2.8 1.2-3.4-.3-.6-2.2-.9-3.3-.2-.4.2-.3.5.1.5zM9.2 6h2.2v1.2c.6-.8 1.5-1.4 2.6-1.4 2.1 0 3.3 1.5 3.3 3.8v4.9H15V10c0-1.3-.6-2-1.6-2s-1.9.7-1.9 2.1v4.4H9.2V6z"/></svg>
+                      <span>Amazon Music</span>
+                    </a>
+
+                    <a class="platform-btn" href="https://www.deezer.com/album/1151707451" target="_blank" rel="noopener noreferrer">
+                      <svg class="platform-icon icon-deezer" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16h3v2H3v-2zm0-3h3v2H3v-2zm4 3h3v2H7v-2zm0-3h3v2H7v-2zm0-3h3v2H7v-2zm4 6h3v2h-3v-2zm0-3h3v2h-3v-2zm4 3h3v2h-3v-2zm0-3h3v2h-3v-2zm0-3h3v2h-3v-2zm4 6h2v2h-2v-2zm0-3h2v2h-2v-2zm0-3h2v2h-2v-2zm0-3h2v2h-2V7z"/></svg>
+                      <span>Deezer</span>
+                    </a>
+
+                    <a class="platform-btn" href="https://www.jiosaavn.com/album/J.-S.-Bach:-BWV-825---Ravel:-M.30/1V8FrT4adJo_" target="_blank" rel="noopener noreferrer">
+                      <svg class="platform-icon icon-jiosaavn" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm2.2 6v6.3a2.6 2.6 0 1 1-1.6-2.4V8.5h-2.5v1.3a.8.8 0 0 1-.8.8H8.5V9.1h1.6V7h4.1v1z"/></svg>
+                      <span>JioSaavn</span>
+                    </a>
+
+                    <a class="platform-btn platform-btn-highlight" href="https://smartlinks.artistcamp.com/9008798793105/" target="_blank" rel="noopener noreferrer">
+                      <svg class="platform-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h7v7h-2V6.41l-9.29 9.3-1.42-1.42 9.3-9.29H14V3zM5 5h6v2H7v10h10v-4h2v6H5V5z"/></svg>
+                      <span data-i18n="disc_all_links">Alle Plattformen</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Page 4: Publikationen -->
+      <section class="fp-section pub-section" id="publikationen" data-page-index="3" aria-label="Publikationen">
+        <div class="fp-content">
+          <div class="container">
+            <header class="section-header fp-anim">
+              <p class="section-script" data-i18n="pub_script">Publikationen</p>
+              <h2 class="section-title" data-i18n="pub_heading">Forschung &amp; Fachbuch</h2>
+            </header>
+
+            <div class="pub-card fp-anim">
+              <div class="pub-cover-wrap">
+                <img src="assets/images/book-cover.jpg" alt="Buchcover Mentaltraining als Unterstützung im Klavierspiel" class="pub-cover">
+              </div>
+
+              <div class="pub-details">
+                <span class="badge badge-subtle">ISBN 978-620-0-44963-4</span>
+                <h3 class="pub-title">Mentaltraining als Unterstützung im Klavierspiel</h3>
+                <p class="pub-subtitle">Die Möglichkeit, Klavierspiel durch mentales Training zu verbessern</p>
+                <p class="pub-author">Shinian He</p>
+                <p class="pub-desc" data-i18n="pub_desc">
+                  Weltweit publizierte und mehrsprachig übersetzte Facharbeit zum Thema Mentales Training im Klavierspiel. Die Arbeit untersucht praxisnah, wie gezielte mentale Strategien das Üben, die Bühnensicherheit und die musikalische Gestaltung unterstützen können.
+                </p>
+
+                <div class="pub-actions">
+                  <a class="btn btn-primary" href="https://www.amazon.de/dp/6208282527" target="_blank" rel="noopener noreferrer" data-i18n="pub_buy">Auf Amazon ansehen</a>
+                  <button type="button" class="btn btn-secondary" data-copy="978-620-0-44963-4" data-copy-msg-de="ISBN kopiert" data-copy-msg-en="ISBN copied" data-i18n="pub_copy_isbn">ISBN kopieren</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Page 5: Kontakt + Footer -->
+      <section class="fp-section contact-section" id="kontakt" data-page-index="4" aria-label="Kontakt">
+        <div class="fp-content contact-grow">
+          <div class="container">
+            <header class="section-header fp-anim">
+              <p class="section-script" data-i18n="contact_script">Kontakt</p>
+              <h2 class="section-title" data-i18n="contact_heading">Konzert- &amp; Presseanfragen</h2>
+              <p class="contact-sub" data-i18n="contact_sub">Für Konzertengagements, Kammermusikprojekte und Presseanfragen wenden Sie sich bitte direkt per E-Mail an:</p>
+            </header>
+
+            <div class="contact-box fp-anim">
+              <a href="mailto:shinianklavier@gmail.com" class="contact-email">shinianklavier@gmail.com</a>
+
+              <div class="contact-actions">
+                <a href="mailto:shinianklavier@gmail.com" class="btn btn-primary" data-i18n="contact_write">E-Mail schreiben</a>
+                <button type="button" class="btn btn-secondary" data-copy="shinianklavier@gmail.com" data-copy-msg-de="E-Mail-Adresse kopiert" data-copy-msg-en="Email address copied" data-i18n="contact_copy">E-Mail kopieren</button>
+              </div>
+
+              <div class="contact-socials" aria-label="Streaming-Plattformen">
+                <a href="https://open.spotify.com/album/1FY6gVZNsyDgg8IEB0xW1Z" target="_blank" rel="noopener noreferrer" aria-label="Spotify" title="Spotify">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm4.58 14.42a.75.75 0 0 1-1.03.25c-2.82-1.72-6.37-2.11-10.55-1.15a.75.75 0 1 1-.34-1.46c4.58-1.05 8.51-.6 11.67 1.33a.75.75 0 0 1 .25 1.03zm1.22-2.72a.94.94 0 0 1-1.29.31c-3.23-1.99-8.15-2.56-11.97-1.4a.94.94 0 1 1-.55-1.8c4.37-1.33 9.79-.68 13.5 1.6a.94.94 0 0 1 .31 1.29zm.11-2.84C14.04 8.56 7.66 8.35 3.96 9.48a1.12 1.12 0 1 1-.65-2.15c4.25-1.29 11.3-1.04 15.74 1.6a1.12 1.12 0 1 1-1.14 1.93z"/></svg>
+                </a>
+                <a href="https://music.apple.com/AT/album/j-s-bach-bwv-825-ravel-m-30-ep/6838291847?uo=4" target="_blank" rel="noopener noreferrer" aria-label="Apple Music" title="Apple Music">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 3v11.18A3.5 3.5 0 1 1 16 11V6.8l-7 1.75v7.63A3.5 3.5 0 1 1 7 13V6.1L18 3z"/></svg>
+                </a>
+                <a href="https://tidal.com/album/580934594/u" target="_blank" rel="noopener noreferrer" aria-label="TIDAL" title="TIDAL">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5 9.5 9.5 6.5 12.5 3.5 9.5 6.5 6.5zm5.5 0 3 3-3 3-3-3 3-3zm5.5 0 3 3-3 3-3-3 3-3zm-5.5 5.5 3 3-3 3-3-3 3-3z"/></svg>
+                </a>
+                <a href="https://music.youtube.com/playlist?list=OLAK5uy_lLsxMk534m-_LaSOkGvAIsFd1tfC47MzA" target="_blank" rel="noopener noreferrer" aria-label="YouTube Music" title="YouTube Music">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 15.2a5.2 5.2 0 1 1 0-10.4 5.2 5.2 0 0 1 0 10.4zm-1.6-7.6v4.8l4.1-2.4-4.1-2.4z"/></svg>
+                </a>
+                <a href="https://www.qobuz.com/us-en/album/j-s-bach-bwv-825-ravel-m30-shinian-he/sug2w54s5ng0q" target="_blank" rel="noopener noreferrer" aria-label="Qobuz" title="Qobuz">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 5.45 16.16l2.2 2.2 1.41-1.41-2.2-2.2A9 9 0 0 0 12 3zm0 14a5 5 0 1 1 0-10 5 5 0 0 1 0 10zm0-7a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"/></svg>
+                </a>
+                <a href="https://www.amazon.de/dp/B0HSCNSTM4" target="_blank" rel="noopener noreferrer" aria-label="Amazon Music" title="Amazon Music">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16.5c4.6 3.1 10.8 3.2 15.6.3a.8.8 0 0 1 .9 1.3c-5.3 3.4-12.1 3.3-17.2-.2a.8.8 0 1 1 .7-1.4zm15.2-1.1c.6.1 1.4-.1 1.9.4.5.6-.1 1.7-.4 2.4-.2.4.1.6.5.3 1.1-.9 1.4-2.8 1.2-3.4-.3-.6-2.2-.9-3.3-.2-.4.2-.3.5.1.5zM9.2 6h2.2v1.2c.6-.8 1.5-1.4 2.6-1.4 2.1 0 3.3 1.5 3.3 3.8v4.9H15V10c0-1.3-.6-2-1.6-2s-1.9.7-1.9 2.1v4.4H9.2V6z"/></svg>
+                </a>
+                <a href="https://www.deezer.com/album/1151707451" target="_blank" rel="noopener noreferrer" aria-label="Deezer" title="Deezer">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16h3v2H3v-2zm0-3h3v2H3v-2zm4 3h3v2H7v-2zm0-3h3v2H7v-2zm0-3h3v2H7v-2zm4 6h3v2h-3v-2zm0-3h3v2h-3v-2zm4 3h3v2h-3v-2zm0-3h3v2h-3v-2zm0-3h3v2h-3v-2zm4 6h2v2h-2v-2zm0-3h2v2h-2v-2zm0-3h2v2h-2v-2zm0-3h2v2h-2V7z"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="site-footer">
+          <div class="footer-inner">
+            <p class="footer-copy">© 2026 Shinian He</p>
+            <div class="footer-links">
+              <button type="button" class="footer-link-btn" data-modal-open="impressum" data-i18n="footer_imprint">Impressum</button>
+              <button type="button" class="footer-link-btn" data-modal-open="datenschutz" data-i18n="footer_privacy">Datenschutz</button>
+            </div>
+          </div>
+        </footer>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Legal Modal -->
+  <div class="modal-backdrop" id="legal-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h2 id="modal-title">Impressum</h2>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Schließen">&times;</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
